@@ -10,9 +10,9 @@ Pac-Man 3D is an independent, unofficial fan-made project. It is not an official
 
 Created using Vibe Coding (AI-assisted development) + Human Testing.»
 
-Latest version: 4.9.2
+Latest version: 4.9.4
 
-"Download Android APK" (https://github.com/eituprocoder/Pac-Man3D/releases/download/APK/Pac-Man-3D-4.9.2.apk)
+"Download Android APK" (https://github.com/eituprocoder/Pac-Man3D/releases/download/APK/Pac-Man-3D-4.9.4.apk)
 
 "All releases" (https://github.com/eituprocoder/Pac-Man3D/releases)
 
