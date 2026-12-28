@@ -1,6 +1,6 @@
 # Pac-Man 3D
 
-**A 3D arcade fan project by Eituprogamer · Android 4.9.7**
+**A 3D arcade fan project by Eituprogamer · Android 4.9.8**
 
 Explore full 3D mazes, chase fruit, escape ghosts, challenge giant bosses and compete with friends. Arcader, Eituprogamer's blue fox mascot, accompanies the Android update experience.
 
