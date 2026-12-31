@@ -1,140 +1,298 @@
-🟡 Pac-Man 3D — v5.1.1
+🟡 Pac-Man 3D — v5.1.2
 
-Pac-Man 3D is an expanded 3D arcade experience featuring classic maze gameplay, advanced boss battles, competitive multiplayer, cooperative adventures, seasonal events, and customizable gameplay.
+Pac-Man 3D is an expanded 3D arcade experience featuring classic maze gameplay, advanced boss battles, competitive multiplayer, cooperative adventures, LIVE gameplay streaming, seasonal events, and customizable gameplay skins.
 
-Play directly in your browser or install the Android application.
+Available for Android, desktop browsers, mobile browsers, and Progressive Web Apps (PWA).
 
 🎮 Game Modes
 
-- Classic: Explore mazes, collect pellets, escape ghosts, and defeat progressively stronger bosses.
-- Co-op: Complete levels with friends and revive defeated teammates by transferring lives.
-- Boss Rush: Battle 25 bosses with unique abilities.
-- Co-op Boss Rush: Defeat bosses together with other players.
-- Championship Edition: Fast-paced gameplay with regenerating maze sections and ghost combos.
+- Classic: Explore mazes, collect pellets, escape ghosts, and defeat increasingly powerful bosses.
+- Co-op: Complete levels with friends and revive defeated teammates.
+- Boss Rush: Battle 25 unique bosses with progressive difficulty.
+- Co-op Boss Rush: Fight powerful bosses alongside your teammates.
+- Championship Edition: Fast-paced gameplay with regenerating maze sections, ghost armies, and score combos.
 - Time Trial: Complete challenges and compete for the fastest times.
-- Pac-Battle: Competitive FFA, Duos, Trios, and Quads.
-- Ghost Tag: Experience multiplayer gameplay with ghost-based mechanics.
+- Pac-Battle FFA: Every player competes individually.
+- Pac-Battle Duos: Teams of two players.
+- Pac-Battle Trios: Teams of three players.
+- Pac-Battle Quads: Teams of four players.
+- Ghost Tag: Multiplayer ghost-based gameplay.
 - Hide and Seek: Hide from opponents or hunt them down.
-- Football: Play competitive football inside a Pac-Man arena.
+- Football: Competitive football inside a Pac-Man arena.
 
 👑 Advanced Boss System
 
 - Progressive maximum boss health.
 - Dynamic health bars.
-- Multiple hits during Power Pellet activation.
-- Player knockback after successful attacks.
+- Multiple attacks during Power Pellet activation.
+- Physical knockback after successful attacks.
 - Advanced boss intelligence.
-- Energy shields, regeneration, invisibility, rage, overdrive, healing crystals, and ghost armies.
-- Neutralized boss state at 1 HP with animated dizziness effects.
-- Interactive finishing cinematics activated by collecting a Power Pellet.
-- Prism Overlord final boss.
+- Progressive difficulty.
+- Energy shields.
+- Regeneration.
+- Ghost Guardians.
+- Overdrive.
+- Rage Mode.
+- Ghost Army.
+- Invisibility.
+- Healing Crystals.
+- Special boss abilities.
+- Boss locations displayed on the minimap.
+- Bosses become dizzy and stop attacking at 1 HP.
+- Collect a Power Pellet to activate the final defeat cinematic.
+
+🌈 Prism Overlord
+
+The ultimate boss appears at:
+
+- Classic Level 256.
+- Boss Rush Level 25.
+- Co-op Boss Rush Level 25.
+
+Featuring a unique rainbow voxel model, exclusive soundtrack, increased movement speed, advanced attacks, and shorter ability cooldowns.
+
+👻 Ghost Mechanics
+
+- Classic ghost behavior.
+- Advanced ghost intelligence.
+- Ghost Pellets.
+- Minion Ghosts.
+- Ghost Guardians and Ghost Armies.
+- Progressive ghost defeat sound effects.
+- Multiple simultaneous ghost defeat sounds.
+- Vulnerable ghosts remain blue throughout the Power Pellet effect.
+- Full compatibility with Classic and Plus gameplay skins.
 
 ⚔️ Competitive Multiplayer
 
+- FFA, Duos, Trios, and Quads.
 - Four central Power Pellets in Pac-Battle arenas.
 - Shared Power Pellet effects between teammates.
 - Friendly fire disabled.
 - Physical knockback between unpowered opponents.
-- Public and private HiveMQ rooms.
-- Private-only PeerJS rooms.
+- Improved movement synchronization.
+- Responsive local controls.
+- Host-authoritative gameplay.
+- Rematch system.
 - Friends and friend requests.
-- Improved connection handling, movement synchronization, and control responsiveness.
+- Monthly leaderboards.
 
-🔴 LIVE Streaming
+🌐 Online Connection Systems
 
-Broadcast your gameplay in real time through the integrated LIVE system.
+Choose between two multiplayer connection technologies.
+
+HiveMQ MQTT
+
+- Public and private rooms.
+- Public room discovery.
+- Improved reconnection handling.
+- Multiplayer state synchronization.
+- Friends system integration.
+
+PeerJS
+
+- Direct peer-to-peer connections where supported.
+- Private-only rooms.
+- Public room visibility automatically disabled.
+- Improved connection handling and responsiveness.
+
+🔴 LIVE Gameplay Streaming
+
+Share your gameplay in real time through the integrated LIVE system.
 
 - Public in-game stream discovery.
 - Gameplay-only broadcasting.
-- No microphone or camera sharing.
-- No permanent LIVE recordings.
+- Up to four simultaneous spectators per stream.
 - Spectators can request to join the next match.
 - Host-controlled invitations.
-- Up to four simultaneous spectators per stream.
+- No microphone capture.
+- No camera capture.
+- No device screen sharing outside the game.
+- No permanent LIVE recordings created by the game.
+- Temporary streaming sessions.
 
-🎨 Gameplay Customization
+🎨 Gameplay Skins
 
-Choose your preferred visual style:
+Customize the appearance of Pac-Man and the ghosts.
 
-- Original Pac-Man 3D.
-- Pac-Man 3D Plus.
+Available styles:
 
-Gameplay skins affect Pac-Man and ghost models locally. Every player can use a different visual configuration without affecting competitive gameplay.
+- Original Pac-Man 3D
+- Pac-Man 3D Plus
+
+Each player can select their preferred gameplay skin independently.
+
+Skins are applied locally and do not modify gameplay mechanics, collision detection, movement speed, or competitive balance.
+
+🎬 Fully 3D Startup Animation
+
+Experience a fully rendered 3D introduction powered by Three.js.
+
+- Animated Pac-Man and ghosts.
+- Neon maze environment.
+- Smooth cinematic camera movements.
+- Real-time 3D rendering.
+- Integrated loading screen.
+- No static introductory image.
+- Lightweight graphical fallback for unsupported devices.
 
 🎉 Seasonal Events
 
-Discover 19 calendar-based events featuring:
+Discover 19 calendar-based events throughout the year.
+
+Events feature:
 
 - Exclusive arcade challenges.
 - Seasonal missions.
 - Event tokens.
 - Unlockable badges.
 - Cosmetic rewards.
-- Special visual effects and trails.
+- Special trails.
+- Seasonal visual effects.
+- Limited-time activities.
 
-🚀 Performance and Graphics
+🤝 Cooperative Revival System
+
+Revive defeated teammates by transferring one of your remaining lives.
+
+- Available in Co-op and Co-op Boss Rush.
+- Revived teammates respawn near the player who revived them.
+- Temporary protection after revival.
+- Confirmation before transferring your final life.
+
+🚀 Performance and Optimization
+
+Designed to support a wide range of devices.
 
 - Adaptive performance optimization.
-- Improved mobile controls.
 - Frame-rate-independent movement.
+- Improved control responsiveness.
 - Reduced rendering overhead.
-- Improved multiplayer responsiveness.
-- Configurable graphics settings.
+- Improved multiplayer synchronization.
+- Configurable graphics quality.
+- Optimized mobile interface.
 - WebGL fallback support.
-- Animated 3D startup sequence.
-- Mobile and desktop compatibility.
+- Touchscreen controls.
+- Desktop keyboard controls.
+- Customizable controls.
+- Responsive interface.
+
+🏆 Progression and Rewards
+
+- XP and player levels.
+- Daily missions.
+- Monthly leaderboards.
+- Time Trial rankings.
+- Championship Edition rankings.
+- Seasonal rewards.
+- Unlockable cosmetics.
+- Player progression.
 
 🛠️ Additional Features
 
 - Level Editor.
-- 3D Replays.
-- XP and progression system.
-- Monthly leaderboards.
-- Daily missions.
-- Custom controls.
-- Original music and sound effects.
+- 3D Replay System.
+- Original soundtracks and sound effects.
+- Animated fruits.
+- Dash ability.
+- Power Pellets.
+- Ghost Pellets.
+- Miru companion.
+- Interactive boss cinematics.
+- Automatic difficulty options.
 - Detailed in-game manual.
-- Android update manager featuring Arcader.
-- Offline gameplay through PWA caching.
+- Friends system.
+- Customizable audio and graphics settings.
+
+📱 Android Application
+
+The Android version includes:
+
+- Integrated game experience.
+- Offline gameplay.
+- Mobile-optimized controls.
+- Adaptive graphics.
+- Update manager.
+- Animated Arcader update mascot.
+- Access to official APK releases.
+
+Android updates require user confirmation through the Android package installer.
+
+📴 Offline PWA Support
+
+Install Pac-Man 3D as a Progressive Web App.
+
+- Offline gameplay after required resources have been cached.
+- Service Worker support.
+- Local game settings.
+- Home screen installation.
+- Offline resource management.
+
+Online multiplayer, LIVE streaming, and online services require an Internet connection.
 
 🔒 Privacy and Fair Play
 
-- No testing cheats included in public releases.
+- No private testing cheats included in public releases.
 - Gameplay skins provide no competitive advantages.
-- PeerJS rooms remain private.
+- PeerJS rooms are private-only.
 - LIVE streaming does not capture microphone or camera input.
-- LIVE sessions are not permanently saved.
+- LIVE recordings are not permanently stored by the game.
+- Multiplayer gameplay uses host-authoritative synchronization.
+
+📋 Latest Update — v5.1.2
+
+- Removed the static introductory image.
+- Added a fully animated 3D startup sequence.
+- Added smooth cinematic camera movements.
+- Fixed vulnerable ghost colors during Power Pellet activation.
+- Ghosts now remain blue throughout the Power Pellet effect.
+- Fixed ghost color compatibility with both gameplay skins.
+- Preserved the previous Pac-Man 3D Plus models.
+- Retained LIVE streaming, expanded events, multiplayer improvements, and adaptive performance optimization.
 
 📥 Play and Download
 
-Official Website:
+Official Website
 
 https://pac-man-3d-ghost-relay.alejandracohen-psico.chatgpt.site
 
-Android APK Releases:
+Android APK Releases
 
 https://github.com/eituprocoder/Pac-Man3D/releases/tag/APK
 
-📋 Latest Update — v5.1.1
-
-- Improved HiveMQ and PeerJS connectivity.
-- Improved movement and control responsiveness.
-- Private-only PeerJS matchmaking.
-- Expanded seasonal calendar and rewards.
-- Integrated LIVE gameplay streaming.
-- Animated 3D loading screen.
-- Adaptive performance improvements.
-- Local gameplay skin selection.
-- Restored the previous Pac-Man 3D Plus visual models.
-
 ⚠️ Development Status
 
-Real-device Android performance and LIVE streaming between physical devices require further testing.
+Pac-Man 3D is actively maintained and continuously improved.
 
-💻 Credits
+Performance may vary depending on device capabilities, browser compatibility, and network conditions.
+
+Additional real-device Android performance testing and LIVE streaming tests between physical devices are still pending.
+
+💻 Technologies
+
+- Three.js
+- JavaScript
+- HTML5
+- CSS3
+- WebGL
+- HiveMQ MQTT
+- PeerJS
+- WebRTC
+- Progressive Web Apps
+- Android WebView
+
+👨‍💻 Credits
 
 Developed by EituProGamer (eituprocoder).
 
-Powered by Three.js, JavaScript, HiveMQ, PeerJS, and Progressive Web App technologies.
+GitHub: https://github.com/eituprocoder
 
-Pac-Man 3D is an unofficial fan-made project and is not affiliated with Bandai Namco Entertainment.
+⚖️ Disclaimer
+
+Pac-Man 3D is an unofficial fan-made project.
+
+This project is not affiliated with, sponsored by, or endorsed by Bandai Namco Entertainment. All respective trademarks and original characters belong to their respective owners.
+
+---
+
+PAC-MAN 3D — A new dimension of arcade gameplay.
